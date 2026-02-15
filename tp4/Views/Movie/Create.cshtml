@@ -1,0 +1,37 @@
+@model tp4.ViewModels.MovieVM
+
+<form asp-action="Create" method="post" enctype="multipart/form-data">
+
+    <div class="form-group">
+        <label asp-for="movie.Name"></label>
+        <input asp-for="movie.Name" class="form-control" />
+        <span asp-validation-for="movie.Name" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="movie.GenreId">Genre</label>
+        <select asp-for="movie.GenreId" class="form-control" asp-items="ViewBag.Genres">
+            <option value="">-- Select Genre --</option>
+        </select>
+        <span asp-validation-for="movie.GenreId" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="movie.Stock">Stock</label>
+        <input asp-for="movie.Stock" type="number" class="form-control" min="0" />
+        <span asp-validation-for="movie.Stock" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="movie.DateAjoutMovie">Movie Added:</label>
+        <input asp-for="movie.DateAjoutMovie" type="datetime-local" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="photo">Photo</label>
+        <input asp-for="photo" type="file" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save Info</button>
+    <a asp-action="Index" class="btn btn-success">Back To List</a>
+</form>

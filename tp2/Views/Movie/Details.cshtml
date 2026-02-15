@@ -1,0 +1,57 @@
+@model AspCoreFirstApp2526.Models.Movie
+
+@{
+    ViewData["Title"] = "Détails";
+}
+
+<h2>Détails du Film</h2>
+
+<style>
+    .details-container {
+        width: 50%;
+        margin: 50px auto;
+        padding: 30px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    
+    .details-row {
+        display: flex;
+        margin-bottom: 20px;
+        padding: 10px;
+        border-bottom: 1px solid #eee;
+    }
+    
+    .details-label {
+        font-weight: bold;
+        width: 120px;
+        margin-right: 20px;
+        color: #333;
+    }
+    
+    .details-value {
+        flex: 1;
+        color: #666;
+    }
+</style>
+
+<div class="details-container">
+    <div class="details-row">
+        <div class="details-label">ID:</div>
+        <div class="details-value">@Model.Id</div>
+    </div>
+    <div class="details-row">
+        <div class="details-label">Nom:</div>
+        <div class="details-value">@Model.Name</div>
+    </div>
+    <div class="details-row">
+        <div class="details-label">Genre:</div>
+        <div class="details-value">@Model.Genre?.Name</div>
+    </div>
+</div>
+
+<div style="text-align: center; margin-top: 20px;">
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Modifier</a>
+    <a asp-action="Index" class="btn btn-primary">Retour à la liste</a>
+</div>

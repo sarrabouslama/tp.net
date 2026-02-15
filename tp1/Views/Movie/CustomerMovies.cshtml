@@ -1,0 +1,19 @@
+@model AspCoreFirstApp2526.ViewModels.MovieCustomerVM
+
+@{
+    ViewData["Title"] = "Customer Movies";
+}
+
+<h2>Client et Films</h2>
+
+<div>
+    <h3>Client: @Model.Customer.Name (ID: @Model.Customer.Id)</h3>
+    
+    <h4>Films:</h4>
+    <ul>
+        @foreach (var movie in Model.Movies)
+        {
+            <li>@movie.Name</li>
+        }
+    </ul>
+</div>

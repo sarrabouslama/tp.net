@@ -1,0 +1,16 @@
+[
+  {
+    "Id": 1,
+    "Name": "Inception",
+    "GenreId": "e1081557-8301-405c-887a-c44e6be1954e",
+    "ImageFile": "inception.jpg",
+    "DateAjoutMovie": "2023-01-15T10:30:00"
+  },
+  {
+    "Id": 2,
+    "Name": "Interstellar",
+    "GenreId": "55c00488-dc7e-4909-bb85-708cba3a48e7",
+    "ImageFile": "interstellar.jpg",
+    "DateAjoutMovie": "2023-02-20T14:45:00"
+  }
+]

@@ -1,0 +1,29 @@
+@model IEnumerable<tp4.Models.Genre>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h2>Genres</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Créer un nouveau genre</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nom</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.Name</td>
+            </tr>
+        }
+    </tbody>
+</table>

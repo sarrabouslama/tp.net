@@ -1,0 +1,25 @@
+@model IEnumerable<AspCoreFirstApp2526.Models.Movie>
+
+@{
+    ViewData["Title"] = "Liste des Films";
+}
+
+<h2>Liste des Films</h2>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nom</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td><a asp-action="Details" asp-route-id="@item.Id">@item.Name</a></td>
+            </tr>
+        }
+    </tbody>
+</table>
